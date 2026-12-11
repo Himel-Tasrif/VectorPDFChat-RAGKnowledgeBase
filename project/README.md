@@ -1,5 +1,7 @@
 # PDF Chat (RAG)
 
+**Author:** Tasrif Nur Himel
+
 Claude-style chat UI to talk to your PDFs. Upload a PDF, index it locally, then ask questions with streamed answers and page citations.
 
 ## What this project uses
